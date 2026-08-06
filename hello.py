@@ -1,3 +1,5 @@
-name = 'github learner'
+def greet(name):
+    return f"Hello, {name}!"
 
-print(f'hello {name}!')
+
+print(greet("GitHub learner"))
